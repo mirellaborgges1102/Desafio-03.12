@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Personagens - Dragon Ball</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="cartao-formulario">
+        <h1>Dragon Ball</h1>
+        <h2>Consulta de Personagens</h2>
+        <p class="instrucao">Digite o nome de um personagem para consultar suas informações.</p>
+
+        <form id="formulario-personagem">
+            <label for="campo-nome">Nome do personagem</label>
+            <div class="linha-busca">
+                <input type="text" id="campo-nome" placeholder="Ex: Goku, Vegeta, Gohan..." required>
+                <button type="submit" id="botao-buscar">Buscar</button>
+            </div>
+        </form>
+
+        <p id="mensagem-status" class="mensagem" aria-live="polite"></p>
+        <section id="resultado-personagem" class="resultado" aria-live="polite"></section>
+    </main>
+</body>
+</html>
